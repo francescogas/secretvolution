@@ -220,3 +220,15 @@ ul.checks li:before{content:"";position:absolute;left:2px;top:18px;width:12px;he
 .cta-band{margin-top:56px;padding:36px;border:1.5px solid var(--ink);border-radius:var(--r);box-shadow:8px 8px 0 var(--gold)}
 .cta-band h2{margin:0 0 .4em;padding:0;border:0}
 @media(max-width:680px){.metrics,ol.phases,ul.checks{grid-template-columns:1fr}.metrics>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.cta-band{padding:24px;box-shadow:5px 5px 0 var(--gold)}}
+
+/* social */
+.social{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin:-8px 0 28px;padding-bottom:28px;border-bottom:1px solid #2C2B28}
+.social span{color:#8E8B82;font-size:.86rem}
+.social a{color:#fff;text-decoration:none;font-weight:700;padding-bottom:2px;border-bottom:2px solid var(--gold)}
+.social a:hover{color:var(--gold)}
+.social-c{margin-top:36px}
+.social-c ul{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+.social-c li a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 2px;border-bottom:1px solid var(--line-2);text-decoration:none;color:var(--ink)}
+.social-c li a:after{content:"↗";color:var(--mut)}
+.social-c li span{color:var(--mut);font-size:.92rem;margin-left:auto}
+.social-c li a:hover b{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
