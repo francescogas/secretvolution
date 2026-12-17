@@ -13,6 +13,7 @@ var msgs=document.getElementById('msgs'),ta=document.getElementById('q'),send=do
 function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
 function run(txt){
  txt=(txt||'').trim();if(!txt)return;
+ if(window.SVIA&&SVIA.attivo()){if(!SVIA.occupato())SVIA.chiedi(txt);return}
  var r=null;for(var i=0;i<R.length;i++){if(R[i].k.test(txt)){r=R[i];break}}
  r=r||G;
  var w=document.getElementById('welcome');if(w)w.style.display='none';var u=document.createElement('div');u.className='b u';u.textContent=txt;msgs.appendChild(u);
