@@ -2,6 +2,7 @@
 // Node 22, nessuna dipendenza. Ascolta solo su 127.0.0.1: da internet si passa da Caddy (HTTPS).
 // Non salva il testo delle domande: in memoria tiene solo i contatori per IP.
 import http from "node:http";
+import { readFile } from "node:fs/promises";
 
 const C = {
   port: +(process.env.PORT || 8787),
@@ -9,6 +10,7 @@ const C = {
   model: process.env.MODELLO || "qwen3.5:4b",
   origini: (process.env.ORIGINI || "https://secretvolution.com,https://www.secretvolution.com").split(",").map((s) => s.trim()),
   sito: process.env.SITO || "https://secretvolution.com",
+  cartellaSito: process.env.CARTELLA_SITO || "", // se impostata, legge i contenuti dai file locali
   perOra: +(process.env.DOMANDE_ORA || 20),
   perMinuto: +(process.env.DOMANDE_MINUTO || 4),
   inParallelo: +(process.env.IN_PARALLELO || 1),
@@ -23,8 +25,9 @@ const STOP = new Set("il lo la i gli le un una uno di da in con su per tra fra e
 const parole = (s) => (s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").match(/[a-z0-9]{3,}/g) || []).filter((w) => !STOP.has(w)).map((w) => w.slice(0, 6));
 async function aggiornaConoscenza() {
   try {
-    const testi = await Promise.all(["/llms-full.txt", "/assets/ia/conoscenza.txt"].map((p) =>
-      fetch(C.sito + p, { signal: AbortSignal.timeout(15000) }).then((r) => (r.ok ? r.text() : "")).catch(() => "")));
+    const testi = await Promise.all(["/llms-full.txt", "/assets/ia/conoscenza.txt"].map((p) => C.cartellaSito
+      ? readFile(C.cartellaSito + p, "utf8").catch(() => "")
+      : fetch(C.sito + p, { signal: AbortSignal.timeout(15000) }).then((r) => (r.ok ? r.text() : "")).catch(() => "")));
     const nuovo = [];
     testi.join("\n").split(/\n(?=## )/).forEach((s) => {
       s = s.trim(); if (!s.startsWith("## ")) return;
@@ -87,7 +90,7 @@ function pulisci(messaggi) {
 }
 
 const server = http.createServer(async (req, res) => {
-  const url = new URL(req.url, "http://x");
+  const url = new URL(req.url.replace(/^\/api\/ia(?=\/)/, ""), "http://x");
   cors(req, res);
   if (req.method === "OPTIONS") { res.writeHead(204); return res.end(); }
   if (req.method === "GET" && url.pathname === "/salute") {

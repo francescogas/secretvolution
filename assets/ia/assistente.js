@@ -4,7 +4,7 @@
 (function(){
 'use strict';
 var me=document.currentScript;
-var API=(me&&me.dataset.api)||'https://ia.secretvolution.com';
+var API=(me&&me.dataset.api)||'/api/ia';
 var WA='https://wa.me/393714556057?text=';
 var box=document.querySelector('.diag');
 if(!box)return;
