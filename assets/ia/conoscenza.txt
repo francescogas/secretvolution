@@ -13,6 +13,7 @@ Non è un consulente legale: le valutazioni legali vanno fatte con un avvocato o
 ## Abbonamenti, prezzi e formazione
 URL: https://secretvolution.com/#percorsi
 
+Parole chiave: prezzo, prezzi, costo, quanto costa, listino, piano, piani, abbonamento, Radar, Pro, Team, pagamento.
 Formazione online con abbonamenti mensili, disdici quando vuoi senza vincoli. Le iscrizioni aprono a breve: si prenota il posto dal modulo contatti e Francesco avvisa quando il pagamento è attivo.
 - Radar AI, 9 euro al mese: ogni settimana una email con le 3 novità AI che contano per una PMI; Semaforo AI aggiornato; archivio dei numeri passati.
 - Pro, 29 euro al mese: tutto il Radar AI; libreria di prompt e modelli pronti (preventivi, email, procedure, report) aggiornata ogni mese; una guida pratica nuova ogni mese; domande e risposte dal vivo una volta al mese con registrazione.
@@ -29,6 +30,7 @@ I nomi dei clienti non vengono resi pubblici.
 ## Contatti e come iniziare
 URL: https://secretvolution.com/#contatti
 
+Parole chiave: contatto, contattare, telefono, numero, email, mail, WhatsApp, appuntamento, chiamata, scrivere.
 Si può scrivere il problema nel box in alto nella home, usare il modulo contatti, scrivere su WhatsApp al +39 371 455 6057 o via email a francesco@secretvolution.com. Canali: LinkedIn, YouTube @SecretVolution, Instagram @secretvolution, X @secretvolution, Facebook.
 
 ## AI Assessment
@@ -36,7 +38,7 @@ URL: https://secretvolution.com/Assessment/
 
 L'AI Assessment è una valutazione di come l'azienda usa oggi l'intelligenza artificiale, con indicazioni su dove partire.
 
-## Assistente IA locale di questo sito
+## Assistente IA di questo sito
 URL: https://secretvolution.com/privacy/
 
-L'assistente del sito è un piccolo modello open source (Qwen3.5 di Alibaba, licenza Apache 2.0) che gira nel browser del visitatore con WebGPU. Le domande non vengono inviate a nessun server. Può sbagliare: per decisioni importanti conviene parlarne con Francesco. È un esempio concreto di AI in locale, lo stesso approccio che si può usare in azienda per non mandare i dati fuori.
+L'assistente del sito usa un modello open source (Qwen3.5 di Alibaba, licenza Apache 2.0) che gira sul server di SecretVolution in Europa con Ollama, senza API di servizi esterni come ChatGPT. Le domande non vengono salvate. Può sbagliare: per decisioni importanti conviene parlarne con Francesco. È un esempio concreto di AI su un server privato, lo stesso approccio che si può usare in azienda per non mandare i dati a terzi.

@@ -14,6 +14,9 @@ function esc(s){var d=document.createElement('div');d.textContent=s;return d.inn
 function run(txt){
  txt=(txt||'').trim();if(!txt)return;
  if(window.SVIA&&SVIA.attivo()){if(!SVIA.occupato())SVIA.chiedi(txt);return}
+ guidata(txt);
+}
+function guidata(txt){
  var r=null;for(var i=0;i<R.length;i++){if(R[i].k.test(txt)){r=R[i];break}}
  r=r||G;
  var w=document.getElementById('welcome');if(w)w.style.display='none';var u=document.createElement('div');u.className='b u';u.textContent=txt;msgs.appendChild(u);
@@ -24,5 +27,6 @@ function run(txt){
 }
 send.addEventListener('click',function(){run(ta.value)});
 ta.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();run(ta.value)}});
+window.SVGuidate=guidata;
 document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){run(c.dataset.q)})});
 })();

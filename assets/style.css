@@ -233,23 +233,13 @@ ul.checks li:before{content:"";position:absolute;left:2px;top:18px;width:12px;he
 .social-c li span{color:var(--mut);font-size:.92rem;margin-left:auto}
 .social-c li a:hover b{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
 
-/* assistente IA locale */
+/* assistente IA */
 .ia-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:10px 20px;border-bottom:1px solid var(--line);font-size:.86rem;color:var(--ink-2)}
 .ia-bar b{font-weight:700;color:var(--ink)}
 .ia-dot{width:8px;height:8px;border-radius:50%;background:var(--line-2);flex:none}
 .ia-dot.on{background:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
 .ia-link{margin-left:auto;background:none;border:0;padding:2px 0;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
 .ia-link:hover{text-decoration-color:var(--ink)}
-.ia-panel{padding:18px 20px;border-bottom:1px solid var(--line);background:var(--paper-2);font-size:.95rem}
-.ia-panel p{margin:0 0 .7em}
-.ia-panel .note{margin:12px 0 0;padding:0;border:0;background:none}
-.ia-t{font-size:1rem}
-.ia-tag{display:inline-block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;background:var(--ink);color:var(--gold);padding:2px 6px;border-radius:2px;vertical-align:2px;margin-left:4px}
-.ia-l{margin:0 0 14px;padding-left:20px;color:var(--ink-2)}.ia-l li{margin:4px 0}
-.ia-act{display:flex;flex-wrap:wrap;gap:8px}
-.ia-prog{height:6px;background:#fff;border:1px solid var(--line-2);border-radius:3px;overflow:hidden;margin:6px 0 8px}
-.ia-prog i{display:block;height:100%;background:var(--gold);transition:width .25s}
-.ia-st{color:var(--mut);font-size:.86rem;font-variant-numeric:tabular-nums}
 .ia-r .ia-c p{margin:0 0 .6em}.ia-r .ia-c p:last-child{margin-bottom:0}.ia-r .ia-c ul{margin:4px 0 8px}
 .ia-wait{color:var(--mut)}
 .ia-stop{margin-top:8px;background:none;border:1px solid var(--line-2);border-radius:var(--r);padding:4px 10px;font:inherit;font-size:.82rem;cursor:pointer;color:var(--ink-2)}
