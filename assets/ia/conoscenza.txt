@@ -1,0 +1,44 @@
+# Conoscenza aggiuntiva per l'assistente IA locale
+# Le guide per problema arrivano da /llms-full.txt. Qui ci sono i fatti della home.
+
+## Chi è Francesco e cosa fa SecretVolution
+URL: https://secretvolution.com/
+
+SecretVolution è la piattaforma di Francesco Gasparinetti, consulente e formatore AI di Musile di Piave (Venezia). Ha oltre vent'anni di esperienza come imprenditore e direttore di aziende in vendite, export, illuminazione LED e automazione. Aiuta titolari di PMI italiane a usare l'intelligenza artificiale con regole chiare e risultati pratici, anche senza un team IT. Racconta il suo lavoro sul canale YouTube SecretVolution.
+
+Servizi: consulenza AI per PMI, formazione del team, automazione con agenti AI, regole sui dati (Semaforo AI), supporto per AI Act e GDPR insieme al consulente legale dell'azienda. Quando serve, i modelli AI possono girare in locale sulle macchine dell'azienda, anche senza connessione.
+
+Non è un consulente legale: le valutazioni legali vanno fatte con un avvocato o un DPO.
+
+## Abbonamenti, prezzi e formazione
+URL: https://secretvolution.com/#percorsi
+
+Parole chiave: prezzo, prezzi, costo, quanto costa, listino, piano, piani, abbonamento, Radar, Pro, Team, pagamento.
+Formazione online con abbonamenti mensili, disdici quando vuoi senza vincoli. Le iscrizioni aprono a breve: si prenota il posto dal modulo contatti e Francesco avvisa quando il pagamento è attivo.
+- Radar AI, 9 euro al mese: ogni settimana una email con le 3 novità AI che contano per una PMI; Semaforo AI aggiornato; archivio dei numeri passati.
+- Pro, 29 euro al mese: tutto il Radar AI; libreria di prompt e modelli pronti (preventivi, email, procedure, report) aggiornata ogni mese; una guida pratica nuova ogni mese; domande e risposte dal vivo una volta al mese con registrazione.
+- Team, 79 euro al mese: tutto il Pro per aziende fino a 5 persone; checklist aggiornata su GDPR e AI Act; risposta via email entro 2 giorni lavorativi alle domande dell'azienda.
+Formazione in presenza e progetti su misura: prezzo su preventivo, si chiede scrivendo a Francesco.
+
+## Casi reali
+URL: https://secretvolution.com/
+
+Preventivi di un'azienda termoidraulica: il titolare, sempre in cantiere, faceva i preventivi la sera e nel weekend. Un agente AI ora prepara le bozze e lui le controlla.
+Tesoreria di un'azienda: la gestione manuale è stata sostituita da un tool agentico che incrocia storico di acquisti e scorte con i dati giornalieri.
+I nomi dei clienti non vengono resi pubblici.
+
+## Contatti e come iniziare
+URL: https://secretvolution.com/#contatti
+
+Parole chiave: contatto, contattare, telefono, numero, email, mail, WhatsApp, appuntamento, chiamata, scrivere.
+Si può scrivere il problema nel box in alto nella home, usare il modulo contatti, scrivere su WhatsApp al +39 371 455 6057 o via email a francesco@secretvolution.com. Canali: LinkedIn, YouTube @SecretVolution, Instagram @secretvolution, X @secretvolution, Facebook.
+
+## AI Assessment
+URL: https://secretvolution.com/Assessment/
+
+L'AI Assessment è una valutazione di come l'azienda usa oggi l'intelligenza artificiale, con indicazioni su dove partire.
+
+## Assistente IA di questo sito
+URL: https://secretvolution.com/privacy/
+
+L'assistente del sito usa un modello open source (Qwen3.5 di Alibaba, licenza Apache 2.0) che gira sul server di SecretVolution in Europa con Ollama, senza API di servizi esterni come ChatGPT. Le domande non vengono salvate. Può sbagliare: per decisioni importanti conviene parlarne con Francesco. È un esempio concreto di AI su un server privato, lo stesso approccio che si può usare in azienda per non mandare i dati a terzi.
